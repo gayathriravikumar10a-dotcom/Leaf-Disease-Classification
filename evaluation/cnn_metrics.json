@@ -1,0 +1,14 @@
+{
+    "model": "Custom CNN",
+    "number_of_classes": 38,
+    "training_images": 39348,
+    "test_images": 10709,
+    "accuracy": 0.8434027453543749,
+    "macro_precision": 0.8355058054138604,
+    "macro_recall": 0.8532234500861016,
+    "macro_f1_score": 0.8270463615818598,
+    "training_time_seconds": 48703.1481197,
+    "inference_time_seconds": 120.90125280000211,
+    "inference_ms_per_image": 11.289686506676825,
+    "epochs_completed": 8
+}

@@ -1,0 +1,2 @@
+model,number_of_classes,training_images,test_images,accuracy,macro_precision,macro_recall,macro_f1_score,training_time_seconds,inference_time_seconds,inference_ms_per_image,epochs_completed
+Custom CNN,38,39348,10709,0.8434027453543749,0.8355058054138604,0.8532234500861016,0.8270463615818598,48703.1481197,120.90125280000211,11.289686506676825,8

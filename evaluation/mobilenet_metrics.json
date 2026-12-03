@@ -1,0 +1,16 @@
+{
+    "model": "MobileNetV2 Transfer Learning",
+    "number_of_classes": 38,
+    "training_images": 39348,
+    "test_images": 10709,
+    "accuracy": 0.9613409281912411,
+    "macro_precision": 0.9480950930196093,
+    "macro_recall": 0.9549462673792881,
+    "macro_f1_score": 0.950842001186051,
+    "feature_extraction_time_seconds": 2166.3533105000097,
+    "classifier_training_time_seconds": 74.58674969999993,
+    "total_training_pipeline_time_seconds": 2240.9400602000096,
+    "inference_time_seconds": 183.95304410000972,
+    "inference_ms_per_image": 17.17742497899054,
+    "epochs_completed": 15
+}

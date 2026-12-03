@@ -1,0 +1,20 @@
+[
+    {
+        "Model": "Custom CNN",
+        "Accuracy": 0.8434027453543749,
+        "Macro Precision": 0.8355058054138604,
+        "Macro Recall": 0.8532234500861016,
+        "Macro F1-score": 0.8270463615818598,
+        "Training Time (minutes)": 811.7191353283334,
+        "Inference Time (ms/image)": 11.289686506676825
+    },
+    {
+        "Model": "MobileNetV2",
+        "Accuracy": 0.9613409281912411,
+        "Macro Precision": 0.9480950930196093,
+        "Macro Recall": 0.9549462673792881,
+        "Macro F1-score": 0.950842001186051,
+        "Training Time (minutes)": 37.34900100333349,
+        "Inference Time (ms/image)": 17.17742497899054
+    }
+]
